@@ -71,6 +71,28 @@ The 16.21% is the share flagged as attrition in this dataset, not an annual turn
 
 **Harsh Kumar** · [Portfolio](https://harsh12103.github.io/) · [GitHub](https://github.com/harsh12103)
 
+
+## Project structure
+
+```text
+hr-analytics-dashboard/
+├── README.md  # Project documentation and interpretation
+├── HR_Analytics.csv  # Dataset
+├── HR_DATA_LICENSE.txt  # Notice accompanying the public data copy
+├── hr-analytics-dashboard.png  # Full dashboard screenshot
+├── readme-kpi-cards.png  # Dashboard detail
+├── readme-job-satisfaction.png  # Dashboard detail
+├── readme-education-field.png  # Dashboard detail
+├── readme-department.png  # Dashboard detail
+├── readme-age-group.png  # Dashboard detail
+├── readme-salary-band.png  # Dashboard detail
+└── readme-tenure.png  # Dashboard detail
+```
+
+**Files:** [HR_Analytics.csv](HR_Analytics.csv) · [HR_DATA_LICENSE.txt](HR_DATA_LICENSE.txt).
+
+The CSV has 1,480 source rows and includes repeated employee IDs. To reproduce the screenshot’s headline KPI, exclude rows with a blank `YearsWithCurrManager`, then count distinct `EmpID` for employees and for employees with `Attrition = Yes`: 229 / 1,413 = 16.21%. A [public copy of the same practice file](https://github.com/Amit380/HR-ANALYTICS-DASHBOARD-/blob/main/HR_Analytics.csv) and its accompanying MIT notice are credited here.
+
 ## Full dashboard
 
 ![Full hr Power BI dashboard](hr-analytics-dashboard.png)
