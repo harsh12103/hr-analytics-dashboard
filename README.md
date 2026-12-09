@@ -1,102 +1,43 @@
-# 📊 HR Analytics Dashboard
+# HR Analytics Dashboard: Employee Attrition
 
-An interactive Power BI dashboard designed to analyze employee attrition and identify patterns across departments, age groups, salary levels, education fields, tenure, and job satisfaction.
+**Business question:** Which employee groups should HR investigate first, and how can it avoid mistaking a large group for a high-risk one?
 
-## 🎯 Business Problem
+This Power BI portfolio project explores employee exits by department, compensation, age, tenure, education and job satisfaction.
 
-Employee attrition can affect workforce stability and increase recruitment and training requirements.
+## Dashboard preview
 
-This project analyzes employee data to answer questions such as:
+![Power BI HR dashboard with employee counts, attrition and workforce breakdowns](hr-analytics-dashboard.png)
 
-* What is the overall employee attrition rate?
-* Which departments have the highest attrition count?
-* Which age groups show the highest attrition?
-* How does attrition vary across salary slabs?
-* How does attrition differ across education fields?
-* What patterns can be explored through job satisfaction and tenure?
+## Dataset and approach
 
-## 🛠️ Tools & Technologies
+- **Unit of analysis:** Employee. The dashboard covers 1,413 employees and 229 flagged exits.
+- **Tools:** Power BI, DAX, Power Query and Excel.
+- The dashboard uses department and gender filters to explore attrition counts and workforce patterns. For a segment comparison, use that segment's employee count as the denominator.
 
-* **Power BI**
-* **DAX**
-* **Power Query**
-* **Microsoft Excel**
-* **Data Visualization**
-* **Business Analysis**
+## KPIs
 
-## 📸 Dashboard Preview
+| Metric | Definition | Result |
+| --- | --- | ---: |
+| Employees | Employees in scope | 1,413 |
+| Exits | Employees flagged as having left | 229 |
+| Attrition share | Exits / employees in the same scope | **16.21%** |
 
-![HR Analytics Dashboard](hr-analytics-dashboard.png)
+## What the dashboard shows
 
-## 📌 Key KPIs
+- **Research & Development had the largest exit count** among departments shown. This is where many exits occurred; it is not proof that an individual in R&D was more likely to leave.
+- **Ages 26–35 and the lowest displayed salary band had the largest exit counts** in their respective breakdowns. Compare rates and group sizes before deciding these are the highest-risk groups.
+- Tenure and job satisfaction give HR additional ways to explore where the pattern is concentrated.
 
-| KPI                    |  Value |
-| ---------------------- | -----: |
-| Total Employees        |  1,413 |
-| Overall Attrition Rate | 16.21% |
-| Monthly Income         |  6.52K |
+## Business recommendation
 
-## 🔎 Key Insights
+Build a department comparison with three columns: headcount, exits and attrition share. Look for groups with both meaningful headcount and a high rate, then break them down by tenure and compensation. Use the result to choose where to review exit interviews or run manager check-ins, not to assign a cause.
 
-### Age
+## Limitations
 
-The **26–35 age group** has the highest attrition count in the dashboard.
+The 16.21% is the share flagged as attrition in this dataset, not an annual turnover rate. The dashboard shows associations, not why employees left. Show denominators alongside rates, especially for small groups.
 
-### Salary
+## How to review
 
-Employees earning **up to 5K** account for the largest attrition count.
+Start with the overall attrition card, then look at department and tenure breakdowns. This repository currently includes the README and dashboard screenshot.
 
-### Department
-
-**Research & Development** has the highest attrition count among the departments shown.
-
-### Education
-
-The dashboard shows variation in attrition across education fields, with **Human Resources representing the largest share in this view**.
-
-### Job Satisfaction & Tenure
-
-Job satisfaction and years at the company can be investigated further to understand employee-retention patterns.
-
-## 📈 Dashboard Features
-
-* Department filter
-* Gender filter
-* Employee count KPI
-* Attrition rate KPI
-* Monthly income KPI
-* Job satisfaction analysis by job role
-* Attrition by education field
-* Attrition by department
-* Attrition by age group
-* Attrition by salary slab
-* Attrition by years at company
-
-## 💡 Business Analysis
-
-The dashboard indicates that attrition is concentrated among certain age and salary groups.
-
-Further analysis of **job satisfaction, tenure, department and compensation** could help identify factors associated with employee turnover.
-
-> Note: The dashboard presents descriptive patterns and associations. It does not establish that any individual factor directly causes employee attrition.
-
-## 🧠 Skills Demonstrated
-
-* Data visualization
-* Dashboard design
-* KPI development
-* DAX
-* Power BI
-* Data analysis
-* Business problem framing
-* Insight communication
-
-## 👨‍💻 Author
-
-**Harsh**
-
-Data Analyst | SQL | Power BI | Python | Excel
-
-* Portfolio: https://harsh12103.github.io
-* GitHub: https://github.com/harsh12103
-* LinkedIn: https://linkedin.com/in/harsh-webdev
+**Harsh Kumar** · [Portfolio](https://harsh12103.github.io/) · [GitHub](https://github.com/harsh12103)
