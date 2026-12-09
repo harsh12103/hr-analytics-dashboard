@@ -4,29 +4,62 @@
 
 This Power BI portfolio project explores employee exits by department, compensation, age, tenure, education and job satisfaction.
 
-## Dashboard preview
+## KPIs
 
-![Power BI HR dashboard with employee counts, attrition and workforce breakdowns](hr-analytics-dashboard.png)
+| KPI | How to read it | Result |
+| --- | --- | ---: |
+| Total employees | Employees in the selected group | 1,413 |
+| Exits | Employees flagged as having left | 229 |
+| Attrition share | Exits / employees in the same group | **16.21%** |
+| Monthly income | Income card for the current selection | 6.52K |
+
+The 229 exits are calculated from the group totals and are not a separate card in the screenshot. The 16.21% is the share flagged in the dataset, not an annual turnover rate.
+
+![HR KPI cards for monthly income, attrition rate and employee count](readme-kpi-cards.png)
+
+## Charts and interpretation
+
+### 1. Job satisfaction by role
+
+This matrix shows satisfaction ratings 1–4 by job role. Compare the distribution within each role, accounting for role size, before flagging a pattern.
+
+![Job satisfaction by role](readme-job-satisfaction.png)
+
+### 2. Attrition by education field
+
+The dashboard reports attrition percentages by education field. Verify the calculation and base employee counts before using the ranking to prioritize action.
+
+![Attrition by education field](readme-education-field.png)
+
+### 3. Attrition by department
+
+Research & Development had 127 exits, Sales 90 and HR 12. Divide by each department’s headcount before deciding which one has the highest attrition rate.
+
+![Attrition by department](readme-department.png)
+
+### 4. Attrition by age group
+
+Ages 26–35 had the largest exit count (111). That does not show that employees in that group were more likely to leave.
+
+![Attrition by age group](readme-age-group.png)
+
+### 5. Attrition by salary band
+
+The lowest displayed salary band accounted for 158 exits. Check the number of employees in each band, then compare within similar roles or tenure groups.
+
+![Attrition by salary band](readme-salary-band.png)
+
+### 6. Attrition by years at company
+
+The count peaks early in tenure. Compare it with the number of employees at each tenure level before treating early tenure as a risk factor.
+
+![Attrition by years at company](readme-tenure.png)
 
 ## Dataset and approach
 
 - **Unit of analysis:** Employee. The dashboard covers 1,413 employees and 229 flagged exits.
 - **Tools:** Power BI, DAX, Power Query and Excel.
 - The dashboard uses department and gender filters to explore attrition counts and workforce patterns. For a segment comparison, use that segment's employee count as the denominator.
-
-## KPIs
-
-| Metric | Definition | Result |
-| --- | --- | ---: |
-| Employees | Employees in scope | 1,413 |
-| Exits | Employees flagged as having left | 229 |
-| Attrition share | Exits / employees in the same scope | **16.21%** |
-
-## What the dashboard shows
-
-- **Research & Development had the largest exit count** among departments shown. This is where many exits occurred; it is not proof that an individual in R&D was more likely to leave.
-- **Ages 26–35 and the lowest displayed salary band had the largest exit counts** in their respective breakdowns. Compare rates and group sizes before deciding these are the highest-risk groups.
-- Tenure and job satisfaction give HR additional ways to explore where the pattern is concentrated.
 
 ## Business recommendation
 
@@ -36,8 +69,8 @@ Build a department comparison with three columns: headcount, exits and attrition
 
 The 16.21% is the share flagged as attrition in this dataset, not an annual turnover rate. The dashboard shows associations, not why employees left. Show denominators alongside rates, especially for small groups.
 
-## How to review
-
-Start with the overall attrition card, then look at department and tenure breakdowns. This repository currently includes the README and dashboard screenshot.
-
 **Harsh Kumar** · [Portfolio](https://harsh12103.github.io/) · [GitHub](https://github.com/harsh12103)
+
+## Full dashboard
+
+![Full hr Power BI dashboard](hr-analytics-dashboard.png)
